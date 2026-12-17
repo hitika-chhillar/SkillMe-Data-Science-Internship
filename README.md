@@ -36,8 +36,8 @@ This project explores the Titanic dataset using Python and Pandas as part of the
 
 ### Project Files
 - Jupyter Notebook: `SkillMe_Week1_Titanic_Analysis.ipynb`
-- Dataset: `Data/train.csv`
-- Charts: `Charts/`
+- Dataset: `train.csv`
+- Charts: `Repository root (PNG files)`
 
 ### Conclusion
 This project provided practical experience in data exploration, missing-value analysis, grouping, statistical summaries, and data visualization using Python.
