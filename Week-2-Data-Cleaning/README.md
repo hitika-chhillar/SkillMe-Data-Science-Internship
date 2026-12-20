@@ -8,4 +8,4 @@ This project focuses on data cleaning and preprocessing using Python.
 - Removing duplicate records
 - Data type correction
 - Data preprocessing
-- Data visualization
+- Data visualization.
