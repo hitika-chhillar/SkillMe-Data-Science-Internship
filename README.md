@@ -81,4 +81,45 @@ Project details, tasks, and learning outcomes will be added after completion.
 - **Development Environment:** Jupyter Notebook
 - **Version Control:** Git and GitHub
 
-## Key
+## Key Learning Objectives
+
+- Understanding and analyzing datasets.
+- Performing data cleaning and preprocessing.
+- Handling missing and inconsistent data.
+- Creating meaningful data visualizations.
+- Extracting insights from datasets.
+- Building and evaluating machine learning models.
+- Comparing model performance using evaluation metrics.
+- Saving and reusing trained machine learning models.
+
+## Repository Structure
+
+```text
+SkillMe-Data-Science-Internship/
+│
+├── README.md
+│
+├── Week-1-Titanic-Analysis/
+│
+├── Week-2-Data-Cleaning/
+│
+├── Week-3-Machine-Learning/
+│   ├── README.md
+│   ├── Data/
+│   ├── Notebook/
+│   ├── Charts/
+│   └── Models/
+│
+└── Week-4-Project/
+```
+
+## Internship Information
+
+- **Organization:** SkillMe
+- **Domain:** Data Science
+- **Duration:** 4 Weeks
+- **Mode:** Remote
+
+---
+
+Thank you for visiting my repository!
