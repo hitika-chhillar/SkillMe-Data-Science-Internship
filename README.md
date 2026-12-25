@@ -6,7 +6,7 @@ Welcome to my Data Science Internship repository!
 
 This repository documents my learning journey, practical assignments, and projects completed during my **4-Week Data Science Internship at SkillMe**.
 
-The internship focuses on developing practical skills in Python, data analysis, data cleaning, data preprocessing, data visualization, and machine learning through hands-on projects and assignments.
+Throughout this internship, I worked on data analysis, data cleaning, data preprocessing, data visualization, machine learning, and interactive dashboard development through hands-on projects.
 
 ## Internship Projects
 
@@ -26,12 +26,12 @@ The internship focuses on developing practical skills in Python, data analysis, 
 
 ### Week 2 – Titanic Data Cleaning & Preprocessing
 
-**Objective:** Clean and prepare the Titanic dataset to improve data quality and make it suitable for further analysis and machine learning.
+**Objective:** Clean and prepare the Titanic dataset for further analysis and machine learning.
 
 **Work Completed:**
 - Data inspection and quality assessment.
 - Identification and handling of missing values.
-- Duplicate record checking and handling.
+- Duplicate record checking.
 - Data type correction.
 - Feature engineering and encoding.
 - Data cleaning and preprocessing.
@@ -67,9 +67,22 @@ The internship focuses on developing practical skills in Python, data analysis, 
 
 [View Week 3 Project](Week-3-Machine-Learning/)
 
-### Week 4 – Upcoming Project
+### Week 4 – Interactive Streamlit Dashboard
 
-Project details, tasks, and learning outcomes will be added after completion.
+**Objective:** Develop an interactive dashboard to demonstrate Titanic passenger survival predictions using the trained machine learning model.
+
+**Work Completed:**
+- Developed an interactive dashboard using Streamlit.
+- Integrated the saved Logistic Regression model using Joblib.
+- Added passenger input widgets for live predictions.
+- Displayed predicted survival outcomes and probabilities.
+- Integrated exploratory data analysis charts.
+- Displayed model performance metrics and feature importance.
+- Tested predictions using different passenger input combinations.
+
+**Tools:** Python, Streamlit, Pandas, Matplotlib, Scikit-learn, Joblib.
+
+[View Week 4 Dashboard & Project Files](Week-3-Machine-Learning/)
 
 ## Technical Skills & Tools
 
@@ -77,11 +90,12 @@ Project details, tasks, and learning outcomes will be added after completion.
 - **Data Analysis:** Pandas, NumPy
 - **Data Visualization:** Matplotlib, Seaborn
 - **Machine Learning:** Scikit-learn
+- **Interactive Dashboards:** Streamlit
 - **Model Persistence:** Joblib
 - **Development Environment:** Jupyter Notebook
 - **Version Control:** Git and GitHub
 
-## Key Learning Objectives
+## Key Learning Outcomes
 
 - Understanding and analyzing datasets.
 - Performing data cleaning and preprocessing.
@@ -91,6 +105,7 @@ Project details, tasks, and learning outcomes will be added after completion.
 - Building and evaluating machine learning models.
 - Comparing model performance using evaluation metrics.
 - Saving and reusing trained machine learning models.
+- Developing interactive dashboards using Streamlit.
 
 ## Repository Structure
 
@@ -103,14 +118,14 @@ SkillMe-Data-Science-Internship/
 │
 ├── Week-2-Data-Cleaning/
 │
-├── Week-3-Machine-Learning/
-│   ├── README.md
-│   ├── Data/
-│   ├── Notebook/
-│   ├── Charts/
-│   └── Models/
-│
-└── Week-4-Project/
+└── Week-3-Machine-Learning/
+    ├── README.md
+    ├── Data/
+    ├── Notebook/
+    ├── Charts/
+    ├── Models/
+    ├── app.py
+    └── requirements.txt
 ```
 
 ## Internship Information
